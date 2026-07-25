@@ -1,0 +1,192 @@
+/* ======================================
+        Large Devices (Laptop)
+====================================== */
+@media (max-width:1200px){
+
+.container{
+
+width:95%;
+
+}
+
+.hero-text h1{
+
+font-size:55px;
+
+}
+
+.hero-image img{
+
+width:450px;
+
+}
+
+}
+/* ======================================
+        Tablets
+====================================== */
+@media (max-width:991px){
+
+.navbar{
+
+padding:15px 0;
+
+}
+
+.hero-content,
+.about-content,
+.contact-container{
+
+display:flex;
+
+flex-direction:column;
+
+text-align:center;
+
+gap:40px;
+
+}
+
+.hero-buttons{
+
+justify-content:center;
+
+flex-wrap:wrap;
+
+}
+
+.menu-container,
+.special-container,
+.services-container{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+.contact-form{
+
+width:100%;
+
+}
+
+}
+/* ======================================
+        Mobile
+====================================== */
+@media (max-width:768px){
+
+.hero{
+
+padding-top:120px;
+
+}
+
+.hero-text h1{
+
+font-size:38px;
+
+line-height:1.4;
+
+}
+
+.hero-text p{
+
+font-size:16px;
+
+}
+
+.hero-image img{
+
+width:280px;
+
+margin:auto;
+
+}
+
+.menu-container,
+.special-container,
+.services-container{
+
+grid-template-columns:1fr;
+
+}
+
+.contact-container{
+
+display:flex;
+
+flex-direction:column;
+
+}
+
+.info-box{
+
+flex-direction:row;
+
+}
+
+.section-title h2{
+
+font-size:30px;
+
+}
+
+}
+/* ======================================
+        Small Mobile
+====================================== */
+
+@media (max-width:576px){
+
+.container{
+
+width:92%;
+
+}
+
+.hero-buttons{
+
+display:flex;
+
+flex-direction:column;
+
+gap:15px;
+
+}
+
+.hero-buttons a{
+
+width:100%;
+
+text-align:center;
+
+}
+
+.order-btn,
+.menu-btn{
+
+width:100%;
+
+}
+
+.contact-form{
+
+padding:20px;
+
+}
+
+.info-box{
+
+flex-direction:column;
+
+text-align:center;
+
+}
+
+.info-box i{
+
+margin-bottom:15px;
+
+}
+
+}
